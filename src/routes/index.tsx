@@ -69,9 +69,6 @@ function Index() {
             {nav.map(([l, h]) => <a key={l} href={h} className="hover:text-gold">{l}</a>)}
           </nav>
           <div className="flex shrink-0 items-center gap-2">
-            <button onClick={() => { const s = !sound; setSound(s); played.current = true; if (s) windChord(); }} className="rounded-full border border-border px-3 py-2 text-xs sm:px-4">
-              {sound ? "Sound on" : "Sound off"}
-            </button>
             <button onClick={() => setMenu(!menu)} aria-label={menu ? "Close menu" : "Open menu"} aria-expanded={menu} className="grid size-10 place-items-center rounded-full border border-border lg:hidden">
               {menu ? <X className="size-5" /> : <Menu className="size-5" />}
             </button>
