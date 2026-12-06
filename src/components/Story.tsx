@@ -105,21 +105,6 @@ export function Story() {
           </div>
         </div>
 
-        <figure className="mx-auto mt-16 w-full max-w-5xl sm:mt-24">
-          <video
-            aria-label="Hsons starter animation"
-            autoPlay
-            loop
-            muted
-            playsInline
-            controls
-            preload="metadata"
-            className="block aspect-video max-h-[70vh] w-full rounded-2xl border border-primary-foreground/15 bg-black/40 object-contain shadow-xl sm:rounded-3xl"
-          >
-            <source src="/animations/starter%20animation.mp4" type="video/mp4" />
-            Your browser does not support video playback.
-          </video>
-        </figure>
       </div>
     </section>
   );
