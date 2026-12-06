@@ -63,7 +63,7 @@ function Index() {
       <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:h-20 sm:px-6">
           <a href="#" aria-label="Hsons Label & Printing Industries home" className="flex shrink-0 items-center">
-            <img src="/images/hsons-logo.png" alt="Hsons Label & Printing Industries" className="h-14 w-[138px] object-contain sm:h-[68px] sm:w-[168px]" />
+            <img src="/images/hsons-logo.png" alt="Hsons Label & Printing Industries" className="h-10 w-[100px] max-w-full object-contain sm:h-11 sm:w-[116px] lg:h-12 lg:w-[128px]" />
           </a>
           <nav className="hidden gap-8 whitespace-nowrap text-sm lg:flex">
             {nav.map(([l, h]) => <a key={l} href={h} className="hover:text-gold">{l}</a>)}
@@ -197,7 +197,7 @@ function Index() {
 
       <footer id="contact" className="border-t border-border bg-card">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 text-sm sm:grid-cols-2 sm:px-6 sm:py-20 lg:grid-cols-4">
-          <div><img src="/images/hsons-logo.png" alt="Hsons Label & Printing Industries" className="h-[82px] w-[205px] object-contain object-left" /><p className="mt-2 text-muted-foreground">Trusted since 1985.</p></div>
+          <div><img src="/images/hsons-logo.png" alt="Hsons Label & Printing Industries" className="h-14 w-[145px] max-w-full object-contain object-left sm:h-16 sm:w-[165px]" /><p className="mt-2 text-muted-foreground">Trusted since 1985.</p></div>
           <div><h3 className="font-bold">Factory</h3><p className="mt-3 text-muted-foreground">Plot# 4003, Ashrafabad, Near Millat Chowk, Sheikhupura Road, Faisalabad.</p><h3 className="mt-5 font-bold">Karachi Office</h3><p className="mt-3 text-muted-foreground">C-175 Block A, North Nazimabad, Karachi.</p></div>
           <div><h3 className="font-bold">Contact</h3><p className="mt-3 text-muted-foreground">Usman Hameed<br /><a href="tel:+923007226681">+92-300-7226681</a><br />041-8787278, 041-8787378</p></div>
           <div><h3 className="font-bold">Email</h3><p className="mt-3 text-muted-foreground"><a href="mailto:info@hsonslabel.com">info@hsonslabel.com</a><br /><a href="mailto:hsonslabel@gmail.com">hsonslabel@gmail.com</a><br />www.hsonslabel.com</p></div>
